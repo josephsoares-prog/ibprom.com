@@ -1,0 +1,33 @@
+/* mobile.css: phone-first layout fixes, added 2026-12-18.
+   Loaded last on every page, so it only adjusts layout. No content or branding. */
+html{-webkit-text-size-adjust:100%}
+img,video{max-width:100%;height:auto}
+
+/* Home pages: the nav was position:fixed and sat on top of the
+   Corridor Intelligence strip, hiding it. It now stays in the page flow
+   under the strip and sticks to the top once you scroll. */
+#ci-strip ~ nav{position:sticky;top:0;gap:12px}
+#ci-strip ~ nav .nav-contact{margin-left:auto}
+#ci-strip ~ .hero{padding-top:4rem}
+
+@media (max-width:600px){
+  #ci-strip ~ nav{padding:.85rem 1.1rem;gap:10px}
+  #ci-strip ~ nav .nav-contact{padding:.6rem 1rem;letter-spacing:1.5px}
+  #ci-strip ~ .hero{min-height:auto;padding:3.25rem 1.25rem 3.5rem}
+  #ci-strip ~ .hero .hero-pre{letter-spacing:2.5px;margin-bottom:1.5rem}
+  #ci-strip ~ .hero .hero-content>p:not(.hero-pre){margin-bottom:2rem}
+  .hero-divider{margin-bottom:2rem}
+  .featured-logos{flex-wrap:wrap;justify-content:center;gap:.6rem 1.5rem}
+  .practice,.approach,.contact{padding:3.5rem 1.25rem}
+  .credentials{padding:3.5rem 1.25rem}
+  .section-subtitle{margin-bottom:2.25rem}
+  .areas-grid{grid-template-columns:1fr;gap:1.25rem}
+  .area-card{padding:1.75rem 1.5rem}
+  .approach-text{font-size:1.3rem}
+  .cred-grid{gap:1.75rem 1rem}
+  .cred-item{min-width:130px;flex:1 1 40%}
+  .contact-cta{letter-spacing:2px;padding:1rem 1.6rem}
+  footer{padding:2.5rem 1.25rem}
+  footer p{line-height:2}
+  footer a{display:inline-block;padding:4px 0}
+}
