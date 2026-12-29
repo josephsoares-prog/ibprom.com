@@ -37,5 +37,8 @@ footer .pos-credit{margin-top:14px!important;padding-top:16px!important;border-t
   .cred-item{min-width:130px;flex:1 1 40%}
   .contact-cta{letter-spacing:2px;padding:1rem 1.6rem}
   footer{padding:2.5rem 1.25rem}
-  footer p a,footer .footer-links a{display:inline-block;padding:4px 0}
+  /* phones: one link per line, no stray dots */
+  footer p a,footer .footer-links a{display:block;padding:5px 0;margin:0}
+  footer .sep{display:none}
+  footer p{margin-bottom:12px}
 }
