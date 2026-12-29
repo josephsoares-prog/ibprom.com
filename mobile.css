@@ -10,6 +10,15 @@ img,video{max-width:100%;height:auto}
 #ci-strip ~ nav .nav-contact{margin-left:auto}
 #ci-strip ~ .hero{padding-top:4rem}
 
+/* Footer, 2026-12-29: one size, colour and spacing for every small line, light
+   enough to read on navy, and a quieter Proof of Standing mark. */
+footer p,footer .footer-links{font-size:13px;font-weight:400;line-height:1.7;letter-spacing:.3px;color:rgba(255,255,255,.82);opacity:1;margin:0 0 8px;text-align:center}
+footer p a,footer .footer-links a{color:#e0c878;text-decoration:none;white-space:nowrap}
+footer p a:hover,footer .footer-links a:hover{color:#fff;text-decoration:underline}
+footer .pos-credit{margin-top:14px!important;padding-top:16px!important;border-top:1px solid rgba(201,168,76,.18)}
+.contact .contact-email{margin:18px 0 0;font-size:15px;color:#4a4a4a}
+.contact .contact-email a{color:#80651a;font-weight:500}
+
 @media (max-width:600px){
   #ci-strip ~ nav{padding:.85rem 1.1rem;gap:10px}
   #ci-strip ~ nav .nav-contact{padding:.6rem 1rem;letter-spacing:1.5px}
@@ -28,6 +37,5 @@ img,video{max-width:100%;height:auto}
   .cred-item{min-width:130px;flex:1 1 40%}
   .contact-cta{letter-spacing:2px;padding:1rem 1.6rem}
   footer{padding:2.5rem 1.25rem}
-  footer p{line-height:2}
-  footer a{display:inline-block;padding:4px 0}
+  footer p a,footer .footer-links a{display:inline-block;padding:4px 0}
 }
