@@ -83,6 +83,9 @@ footer li.t{color:rgba(255,255,255,.82)}
 footer ul a{color:var(--gold-lt);text-decoration:none}
 footer ul a:hover{color:#fff;text-decoration:underline}
 footer .lines{display:grid;gap:8px}
+footer .lines p{display:flex;flex-wrap:wrap;gap:0 26px}
+footer .duns{color:var(--gold-lt);text-decoration:none;white-space:nowrap}
+footer .duns:hover{color:#fff;text-decoration:underline}
 .pos{display:inline-flex;align-items:center;gap:11px;color:var(--gold-lt);text-decoration:none;font-size:15px;white-space:nowrap}
 .pos svg{height:44px;width:auto}
 
@@ -115,6 +118,7 @@ footer .lines{display:grid;gap:8px}
   footer ul{flex-direction:column;gap:0}footer li{padding:0}
   footer ul a{display:block;padding:9px 0}
   footer .lines{gap:18px}
+  footer .duns{padding:9px 0}
 }
 @media(max-width:460px){.lead dl div{grid-template-columns:minmax(0,1fr)}.btn{display:block;text-align:center}.hero nav .more{padding-top:4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
