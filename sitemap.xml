@@ -19,6 +19,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ibprom.com/"/>
   </url>
   <url>
+    <loc>https://ibprom.com/request-a-meeting.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibprom.com/request-a-meeting.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://ibprom.com/demander-une-rencontre.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ibprom.com/request-a-meeting.html"/>
+  </url>
+  <url>
+    <loc>https://ibprom.com/demander-une-rencontre.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibprom.com/request-a-meeting.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://ibprom.com/demander-une-rencontre.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ibprom.com/request-a-meeting.html"/>
+  </url>
+  <url>
     <loc>https://ibprom.com/privacy.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>yearly</changefreq>
